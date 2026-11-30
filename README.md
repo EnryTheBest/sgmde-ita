@@ -28,15 +28,14 @@ Questa repository raccoglie tutti gli script utilizzati, la documentazione del p
 
 ## Stato del progetto
 
-| Versione | Data | Note |
-|---|---|---|
-| 1.0.0 | 04/07/2026 | Prima pubblicazione della patch ITA |
-| 2.0.0 | In arrivo (novembre 2026) | Revisione totale di dialoghi, e-mail e tips |
-| X.X.X | Entro la fine del 2026 / gennaio 2027 | Traduzioni OP/ED, CG tradotte |
+| Versione | Stato | Data | Note |
+| :--- | :--- | :--- | :--- |
+| **1.0.0** | ✅ Rilasciata | 04/07/2026 | Prima pubblicazione della patch ITA |
+| **2.0.0** | ✅ Rilasciata | 30/11/2026 | Revisione totale di dialoghi, e-mail e tips |
+| **2.1.0** | 🔄 In corso | Dic 2026 – Gen 2027 | Ulteriore revisione di alcuni refusi residui |
+| **3.X.X** | 📅 Pianificata | TBD | Traduzione delle CG e delle OP/ED |
 
 Changelog dettagliato in [CHANGELOG.md](CHANGELOG.md).
-
-Il gioco è già completamente giocabile e godibile con la 1.0.0, ma qualche imperfezione in mail secondarie/tips verrà sistemata nelle prossime versioni.
 
 ## Installazione (riassunto)
 
