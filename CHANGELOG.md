@@ -2,9 +2,7 @@
 
 Tutte le modifiche rilevanti alla patch ITA sono elencate qui, con la data di pubblicazione corrispondente sulla guida Steam.
 
-## [2.0.0] - in arrivo (novembre 2026)
-
-In lavorazione:
+## [2.0.0] - 30/11/2026
 
 - Revisione totale dei dialoghi, e-mail e delle tips di tutti i capitoli
 
