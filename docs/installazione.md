@@ -13,13 +13,8 @@ Per far funzionare la traduzione bisogna prima installare la patch del team Comm
 
 ## Installazione della patch ITA
 
-1. Scarica `SGMDE_ITA-PATCH_1.0.0.rar` dal link MEGA riportato nella guida Steam ed estrai l'archivio
-2. Apri la cartella `release 1.0.0`
-3. Copia le due cartelle `languagebarrier` e `USRDIR` e incollale nella cartella del gioco (default: `C:\Program Files (x86)\Steam\steamapps\common\SG_My Darling's Embrace`), sovrascrivendo i file esistenti
-4. Avvia il gioco dall'icona creata dall'installer della patch CoZ e verifica che menu e dialoghi siano in italiano
-
-## Note
-
-Possono esserci imperfezioni in mail secondarie, tips o altri testi minori, ma il gioco è completamente giocabile e godibile al 100%. Gli aggiornamenti successivi vengono elencati nel [CHANGELOG](../CHANGELOG.md) con relativa data.
-
-Se noti un problema o un'imperfezione, verifica prima di tutto di avere l'ultima versione della patch.
+1. Scarica l'ultima versione della patch ITA dalla sezione [Releases](https://github.com/EnryTheBest/sgmde-ita/releases) (oppure dal link MEGA riportato nella guida Steam)
+2. Estrai l'archivio con WinRAR o 7-Zip
+3. Apri la cartella estratta dall'archivio
+4. Copia le due cartelle `languagebarrier` e `USRDIR` e incollale nella cartella del gioco (default: `C:\Program Files (x86)\Steam\steamapps\common\SG_My Darling's Embrace`), sovrascrivendo i file esistenti
+5. Avvia il gioco dall'icona creata dall'installer della patch CoZ e verifica che menu e dialoghi siano in italiano
